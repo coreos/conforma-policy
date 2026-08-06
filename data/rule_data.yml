@@ -36,3 +36,9 @@ rule_data:
     - fedora-updates-testing
     - fedora-updates-testing-modular
     - rawhide
+
+  allowed_rpm_signature_keys:
+    # Fedora Rawhide
+    - 655a4b02f577861e
+    # Fedora 44
+    - dbfcf71c6d9f90a6
